@@ -1,4 +1,4 @@
-% Converts base 10 number into factoradic
+% Converts base 10 number into factoradic 
 
 function factoradic = get_factoradic(k, n, factorials)
     % MATLAB uses 1 as first index, factoradic's indexes are one extra
